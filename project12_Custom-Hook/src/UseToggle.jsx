@@ -11,7 +11,7 @@ const UseToggle = (defaultvalue)=>{
 
         if(typeof val != "boolean"){
             console.log("if")
-            setValue(!value)
+            setValue((prev)=> !prev)
         }else{
             console.log("else");
             setValue(val)           
