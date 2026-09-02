@@ -1,3 +1,4 @@
+import Home from "./Home";
 
 
 const NavBar = ()=>{
@@ -6,7 +7,7 @@ const NavBar = ()=>{
         <div className="bg-zinc-400">
             <h1>Welcome</h1>
             <p>
-                
+                <Home/>
             </p>
         </div>
     )
