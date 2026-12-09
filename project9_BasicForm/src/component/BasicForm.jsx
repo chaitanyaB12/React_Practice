@@ -22,6 +22,7 @@ const reducer = (state , action)=>{
     const [users, setUsers] = useState([])
 
     const handleClick = ()=>{
+        if(!state.name.trim() || !state.email.trim() || !state.age.trim() || !state.gender.trim() || !state.city.trim()) return;
         console.log(state);
         setUsers([...users, state])
         dispatch({type:"Reset"})
